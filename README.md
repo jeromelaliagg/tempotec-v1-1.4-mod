@@ -1,0 +1,2 @@
+# tempotec-v1-1.4-mod
+Based on https://github.com/mykbas/tempotec-v1-mod modification
